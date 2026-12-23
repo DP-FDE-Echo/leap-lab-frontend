@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Uni-Lab 实验中心</title>
+    <script>
+      sessionStorage.setItem('spa-path', location.pathname + location.search + location.hash)
+      var parts = location.pathname.split('/').filter(Boolean)
+      var root = parts.length > 1 ? '/' + parts[0] + '/' : '/'
+      location.replace(root)
+    </script>
+  </head>
+  <body></body>
+</html>
