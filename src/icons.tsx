@@ -1,4 +1,5 @@
 import type { SVGProps } from 'react'
+import logoUrl from './assets/logo.png'
 
 type P = SVGProps<SVGSVGElement>
 
@@ -7,17 +8,7 @@ function I(props: P) {
 }
 
 export function LogoMark({ size = 28 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden>
-      <path d="M16 48h32" stroke="#2F3B58" strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M20 48V34c0-7 6-11 12-11" stroke="#2F3B58" strokeWidth="3.4" strokeLinecap="round" />
-      <circle cx="34" cy="18" r="6.2" stroke="#2F3B58" strokeWidth="3.4" />
-      <path d="M39 22.5 48 32" stroke="#2F3B58" strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M46 30c4.5 1 7 4.2 7 8.5V44" stroke="#2F3B58" strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M39 52h14l-2.2-9h-9.6L39 52Z" fill="#3F49D5" />
-      <circle cx="46" cy="47.2" r="1.7" fill="#fff" />
-    </svg>
-  )
+  return <img src={logoUrl} width={size} height={size} alt="" aria-hidden style={{ objectFit: 'contain', flex: 'none' }} />
 }
 
 export const IconOverview = (p: P) => <I {...p}><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5Z" /></I>
