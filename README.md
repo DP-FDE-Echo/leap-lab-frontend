@@ -2,6 +2,10 @@
 
 这是按跃迁实验室使用手册和业务示例截图复刻的前端演示项目。页面可以登录、编排流程、发起实验，并在工站操作台管理物料和试剂。数据保存在浏览器本地，不连接真机或线上实验中心。
 
+在线演示：https://bloodthirsty0825.github.io/leap-lab-frontend/
+
+源码仓库：https://github.com/bloodthirsty0825/leap-lab-frontend
+
 ## 本地启动
 
 需要 Node.js 20 或更高版本。
@@ -29,7 +33,9 @@ npm run preview
 
 `npm run build` 会生成 `dist/`。这是纯静态站点，放到任意静态托管即可。前端路由使用浏览器地址。项目已带 `public/404.html`，可以放到 GitHub Pages 这类不会自动回退路径的托管上。
 
-分享源码时，把整个项目目录交给对方即可，不要带上 `node_modules` 和 `dist`。对方按上面的步骤安装依赖后，就可以继续改页面和示例数据。
+当前演示站从 `gh-pages` 分支发布。改完页面后执行 `npm run build`，再把 `dist/` 里的文件更新到 `gh-pages` 分支，固定链接会保持不变。
+
+分享源码时，把整个项目目录交给对方即可，不要带上 `node_modules` 和 `dist`。对方按上面的步骤安装依赖后，就可以继续改页面和示例数据。对方也可以 fork 源码仓库，在自己的账号下继续开发。
 
 ## 目录
 
