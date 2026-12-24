@@ -2,9 +2,9 @@
 
 这是按跃迁实验室使用手册和业务示例截图复刻的前端演示项目。页面可以登录、编排流程、发起实验，并在工站操作台管理物料和试剂。数据保存在浏览器本地，不连接真机或线上实验中心。
 
-在线演示：https://bloodthirsty0825.github.io/leap-lab-frontend/
+在线演示：https://dp-fde-echo.github.io/leap-lab-frontend/
 
-源码仓库：https://github.com/bloodthirsty0825/leap-lab-frontend
+源码仓库：https://github.com/DP-FDE-Echo/leap-lab-frontend
 
 ## 本地启动
 
